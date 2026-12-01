@@ -85,7 +85,7 @@
     {
       "ticker": "PARA",
       "date": "2025-07-07",
-      "price": 99916.87,
+      "price": 99916.88,
       "rsi": 99.6,
       "type": "overbought",
       "forward_return": -102.62
@@ -133,7 +133,7 @@
     {
       "ticker": "PARA",
       "date": "2025-06-30",
-      "price": 101467.3,
+      "price": 101467.31,
       "rsi": 96.8,
       "type": "overbought",
       "forward_return": -102.26
@@ -149,7 +149,7 @@
     {
       "ticker": "PARA",
       "date": "2025-07-02",
-      "price": 111114.45,
+      "price": 111114.46,
       "rsi": 99.8,
       "type": "overbought",
       "forward_return": -102.24
@@ -166,68 +166,56 @@
   "currentOversold": [
     {
       "ticker": "CTVA",
-      "date": "2026-11-27",
-      "price": 8.26,
-      "rsi": 16.3
-    },
-    {
-      "ticker": "FSLR",
-      "date": "2026-11-27",
-      "price": 149.77,
-      "rsi": 17.0
+      "date": "2026-11-30",
+      "price": 8.12,
+      "rsi": 12.6
     },
     {
       "ticker": "INTU",
-      "date": "2026-11-27",
-      "price": 271.94,
-      "rsi": 17.7
+      "date": "2026-11-30",
+      "price": 270.54,
+      "rsi": 18.0
+    },
+    {
+      "ticker": "FSLR",
+      "date": "2026-11-30",
+      "price": 147.97,
+      "rsi": 18.9
+    },
+    {
+      "ticker": "LW",
+      "date": "2026-11-30",
+      "price": 51.37,
+      "rsi": 19.1
     }
   ],
   "currentOverbought": [
     {
       "ticker": "AES",
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "price": 15.03,
-      "rsi": 90.0
+      "rsi": 88.2
     },
     {
       "ticker": "PARA",
-      "date": "2026-11-27",
-      "price": 2.72,
-      "rsi": 86.2
-    },
-    {
-      "ticker": "CHRW",
-      "date": "2026-11-27",
-      "price": 146.98,
-      "rsi": 85.5
-    },
-    {
-      "ticker": "ORLY",
-      "date": "2026-11-27",
-      "price": 96.28,
-      "rsi": 82.8
-    },
-    {
-      "ticker": "EIX",
-      "date": "2026-11-27",
-      "price": 63.53,
+      "date": "2026-11-30",
+      "price": 2.45,
       "rsi": 81.1
     }
   ],
   "oversoldStats": {
-    "count": 8861,
+    "count": 8886,
     "avg_return": 3.73,
     "median_return": 2.94,
     "win_rate": 57.7,
     "best_return": 331.09,
-    "worst_return": -104.4
+    "worst_return": -104.29
   },
   "overboughtStats": {
-    "count": 17864,
-    "avg_return": 3.78,
-    "median_return": 2.66,
-    "win_rate": 58.7,
+    "count": 17525,
+    "avg_return": 3.64,
+    "median_return": 2.49,
+    "win_rate": 58.2,
     "best_return": 165.61,
     "worst_return": -102.62
   },
@@ -726,5 +714,5 @@
     "overboughtThreshold": 80,
     "lookbackYears": 3
   },
-  "lastUpdated": "2026-11-28T03:38:22.198443Z"
+  "lastUpdated": "2026-12-01T10:16:45.164638Z"
 }
