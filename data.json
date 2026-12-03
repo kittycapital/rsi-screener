@@ -88,7 +88,7 @@
       "price": 13.21,
       "rsi": 84.8,
       "type": "overbought",
-      "forward_return": -67.46
+      "forward_return": -67.61
     },
     {
       "ticker": "PARA",
@@ -165,41 +165,47 @@
   ],
   "currentOversold": [
     {
-      "ticker": "CTVA",
-      "date": "2026-12-02",
-      "price": 8.1,
-      "rsi": 14.3
+      "ticker": "PARA",
+      "date": "2026-12-03",
+      "price": 2.9,
+      "rsi": 13.4
     },
     {
       "ticker": "INTU",
-      "date": "2026-12-02",
-      "price": 272.46,
-      "rsi": 16.8
+      "date": "2026-12-03",
+      "price": 272.51,
+      "rsi": 18.9
     }
   ],
   "currentOverbought": [
     {
-      "ticker": "AES",
-      "date": "2026-12-01",
-      "price": 15.04,
-      "rsi": 87.5
+      "ticker": "PCG",
+      "date": "2026-12-03",
+      "price": 14.64,
+      "rsi": 83.5
+    },
+    {
+      "ticker": "PANW",
+      "date": "2026-12-03",
+      "price": 461.91,
+      "rsi": 82.2
     }
   ],
   "oversoldStats": {
-    "count": 8924,
-    "avg_return": 3.9,
-    "median_return": 2.96,
-    "win_rate": 57.7,
+    "count": 8954,
+    "avg_return": 3.92,
+    "median_return": 2.99,
+    "win_rate": 57.8,
     "best_return": 331.09,
     "worst_return": -99.78
   },
   "overboughtStats": {
-    "count": 17461,
-    "avg_return": 3.82,
+    "count": 17451,
+    "avg_return": 3.84,
     "median_return": 2.54,
     "win_rate": 58.4,
     "best_return": 165.61,
-    "worst_return": -67.46
+    "worst_return": -67.61
   },
   "availableTickers": [
     "A",
@@ -207,6 +213,7 @@
     "ABBV",
     "ABNB",
     "ABT",
+    "ACGL",
     "ACN",
     "ADBE",
     "ADI",
@@ -215,7 +222,6 @@
     "ADSK",
     "AEE",
     "AEP",
-    "AES",
     "AFL",
     "AIG",
     "AIZ",
@@ -695,5 +701,5 @@
     "overboughtThreshold": 80,
     "lookbackYears": 3
   },
-  "lastUpdated": "2026-12-02T17:06:38.699836Z"
+  "lastUpdated": "2026-12-03T21:15:18.404826Z"
 }
