@@ -192,18 +192,18 @@
     }
   ],
   "oversoldStats": {
-    "count": 8954,
-    "avg_return": 3.92,
-    "median_return": 2.99,
+    "count": 8936,
+    "avg_return": 3.94,
+    "median_return": 2.98,
     "win_rate": 57.8,
     "best_return": 331.09,
     "worst_return": -99.78
   },
   "overboughtStats": {
-    "count": 17451,
-    "avg_return": 3.84,
-    "median_return": 2.54,
-    "win_rate": 58.4,
+    "count": 17234,
+    "avg_return": 3.82,
+    "median_return": 2.52,
+    "win_rate": 58.3,
     "best_return": 165.61,
     "worst_return": -67.61
   },
@@ -628,7 +628,6 @@
     "TAP",
     "TDG",
     "TDY",
-    "TECH",
     "TEL",
     "TER",
     "TFC",
@@ -701,5 +700,5 @@
     "overboughtThreshold": 80,
     "lookbackYears": 3
   },
-  "lastUpdated": "2026-12-03T21:15:18.404826Z"
+  "lastUpdated": "2026-12-04T10:52:10.309769Z"
 }
