@@ -166,44 +166,56 @@
   "currentOversold": [
     {
       "ticker": "PARA",
-      "date": "2026-12-03",
-      "price": 2.9,
-      "rsi": 13.4
+      "date": "2026-12-04",
+      "price": 2.96,
+      "rsi": 11.2
     },
     {
-      "ticker": "INTU",
-      "date": "2026-12-03",
-      "price": 272.51,
-      "rsi": 18.9
+      "ticker": "MSFT",
+      "date": "2026-12-04",
+      "price": 450.0,
+      "rsi": 16.3
+    },
+    {
+      "ticker": "NOW",
+      "date": "2026-12-04",
+      "price": 84.46,
+      "rsi": 18.4
     }
   ],
   "currentOverbought": [
     {
-      "ticker": "PCG",
-      "date": "2026-12-03",
-      "price": 14.64,
-      "rsi": 83.5
+      "ticker": "FTNT",
+      "date": "2026-12-04",
+      "price": 178.25,
+      "rsi": 84.7
     },
     {
       "ticker": "PANW",
-      "date": "2026-12-03",
-      "price": 461.91,
-      "rsi": 82.2
+      "date": "2026-12-04",
+      "price": 466.61,
+      "rsi": 82.7
+    },
+    {
+      "ticker": "FFIV",
+      "date": "2026-12-04",
+      "price": 395.9,
+      "rsi": 80.6
     }
   ],
   "oversoldStats": {
-    "count": 8936,
-    "avg_return": 3.94,
-    "median_return": 2.98,
+    "count": 8953,
+    "avg_return": 3.92,
+    "median_return": 3.0,
     "win_rate": 57.8,
     "best_return": 331.09,
     "worst_return": -99.78
   },
   "overboughtStats": {
-    "count": 17234,
-    "avg_return": 3.82,
-    "median_return": 2.52,
-    "win_rate": 58.3,
+    "count": 17171,
+    "avg_return": 3.79,
+    "median_return": 2.48,
+    "win_rate": 58.2,
     "best_return": 165.61,
     "worst_return": -67.61
   },
@@ -700,5 +712,5 @@
     "overboughtThreshold": 80,
     "lookbackYears": 3
   },
-  "lastUpdated": "2026-12-04T10:52:10.309769Z"
+  "lastUpdated": "2026-12-05T03:12:30.238358Z"
 }
