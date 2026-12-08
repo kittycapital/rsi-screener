@@ -109,7 +109,7 @@
     {
       "ticker": "UNH",
       "date": "2025-04-11",
-      "price": 576.17,
+      "price": 572.48,
       "rsi": 82.7,
       "type": "overbought",
       "forward_return": -50.99
@@ -133,7 +133,7 @@
     {
       "ticker": "UNH",
       "date": "2025-04-10",
-      "price": 571.3,
+      "price": 567.64,
       "rsi": 81.8,
       "type": "overbought",
       "forward_return": -49.07
@@ -166,56 +166,50 @@
   "currentOversold": [
     {
       "ticker": "PARA",
-      "date": "2026-12-04",
-      "price": 2.96,
-      "rsi": 11.2
+      "date": "2026-12-07",
+      "price": 2.8,
+      "rsi": 11.7
     },
     {
-      "ticker": "MSFT",
-      "date": "2026-12-04",
-      "price": 450.0,
-      "rsi": 16.3
+      "ticker": "INTU",
+      "date": "2026-12-07",
+      "price": 273.77,
+      "rsi": 17.5
     },
     {
       "ticker": "NOW",
-      "date": "2026-12-04",
-      "price": 84.46,
-      "rsi": 18.4
+      "date": "2026-12-07",
+      "price": 83.49,
+      "rsi": 19.8
     }
   ],
   "currentOverbought": [
     {
-      "ticker": "FTNT",
-      "date": "2026-12-04",
-      "price": 178.25,
-      "rsi": 84.7
+      "ticker": "FFIV",
+      "date": "2026-12-07",
+      "price": 395.88,
+      "rsi": 83.2
     },
     {
       "ticker": "PANW",
-      "date": "2026-12-04",
-      "price": 466.61,
-      "rsi": 82.7
-    },
-    {
-      "ticker": "FFIV",
-      "date": "2026-12-04",
-      "price": 395.9,
-      "rsi": 80.6
+      "date": "2026-12-07",
+      "price": 455.14,
+      "rsi": 80.8
     }
   ],
   "oversoldStats": {
-    "count": 8953,
+    "count": 8942,
     "avg_return": 3.92,
-    "median_return": 3.0,
+    "median_return": 3.01,
     "win_rate": 57.8,
     "best_return": 331.09,
     "worst_return": -99.78
   },
   "overboughtStats": {
-    "count": 17171,
-    "avg_return": 3.79,
-    "median_return": 2.48,
-    "win_rate": 58.2,
+    "count": 16928,
+    "avg_return": 3.68,
+    "median_return": 2.39,
+    "win_rate": 57.9,
     "best_return": 165.61,
     "worst_return": -67.61
   },
@@ -260,7 +254,6 @@
     "APTV",
     "ARE",
     "ATO",
-    "AVGO",
     "AVY",
     "AWK",
     "AXON",
@@ -712,5 +705,5 @@
     "overboughtThreshold": 80,
     "lookbackYears": 3
   },
-  "lastUpdated": "2026-12-05T03:12:30.238358Z"
+  "lastUpdated": "2026-12-08T07:20:31.720489Z"
 }
