@@ -166,49 +166,55 @@
   "currentOversold": [
     {
       "ticker": "PARA",
-      "date": "2026-12-07",
-      "price": 2.8,
-      "rsi": 11.7
-    },
-    {
-      "ticker": "INTU",
-      "date": "2026-12-07",
-      "price": 273.77,
-      "rsi": 17.5
-    },
-    {
-      "ticker": "NOW",
-      "date": "2026-12-07",
-      "price": 83.49,
-      "rsi": 19.8
+      "date": "2026-12-08",
+      "price": 2.61,
+      "rsi": 15.8
     }
   ],
   "currentOverbought": [
     {
       "ticker": "FFIV",
-      "date": "2026-12-07",
-      "price": 395.88,
-      "rsi": 83.2
+      "date": "2026-12-08",
+      "price": 412.53,
+      "rsi": 85.0
     },
     {
       "ticker": "PANW",
-      "date": "2026-12-07",
-      "price": 455.14,
+      "date": "2026-12-08",
+      "price": 471.11,
+      "rsi": 84.4
+    },
+    {
+      "ticker": "FTNT",
+      "date": "2026-12-08",
+      "price": 184.56,
+      "rsi": 81.9
+    },
+    {
+      "ticker": "IBM",
+      "date": "2026-12-08",
+      "price": 286.19,
+      "rsi": 81.2
+    },
+    {
+      "ticker": "AXON",
+      "date": "2026-12-08",
+      "price": 397.42,
       "rsi": 80.8
     }
   ],
   "oversoldStats": {
-    "count": 8942,
-    "avg_return": 3.92,
-    "median_return": 3.01,
-    "win_rate": 57.8,
+    "count": 8989,
+    "avg_return": 3.96,
+    "median_return": 3.06,
+    "win_rate": 57.9,
     "best_return": 331.09,
     "worst_return": -99.78
   },
   "overboughtStats": {
-    "count": 16928,
-    "avg_return": 3.68,
-    "median_return": 2.39,
+    "count": 16971,
+    "avg_return": 3.71,
+    "median_return": 2.4,
     "win_rate": 57.9,
     "best_return": 165.61,
     "worst_return": -67.61
@@ -254,6 +260,7 @@
     "APTV",
     "ARE",
     "ATO",
+    "AVGO",
     "AVY",
     "AWK",
     "AXON",
@@ -705,5 +712,5 @@
     "overboughtThreshold": 80,
     "lookbackYears": 3
   },
-  "lastUpdated": "2026-12-08T07:20:31.720489Z"
+  "lastUpdated": "2026-12-09T06:15:52.546828Z"
 }
