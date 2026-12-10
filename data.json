@@ -166,53 +166,35 @@
   "currentOversold": [
     {
       "ticker": "PARA",
-      "date": "2026-12-08",
-      "price": 2.61,
-      "rsi": 15.8
+      "date": "2026-12-09",
+      "price": 2.48,
+      "rsi": 18.1
     }
   ],
   "currentOverbought": [
     {
-      "ticker": "FFIV",
-      "date": "2026-12-08",
-      "price": 412.53,
-      "rsi": 85.0
-    },
-    {
-      "ticker": "PANW",
-      "date": "2026-12-08",
-      "price": 471.11,
-      "rsi": 84.4
-    },
-    {
-      "ticker": "FTNT",
-      "date": "2026-12-08",
-      "price": 184.56,
+      "ticker": "AXON",
+      "date": "2026-12-09",
+      "price": 409.9,
       "rsi": 81.9
     },
     {
       "ticker": "IBM",
-      "date": "2026-12-08",
-      "price": 286.19,
-      "rsi": 81.2
-    },
-    {
-      "ticker": "AXON",
-      "date": "2026-12-08",
-      "price": 397.42,
-      "rsi": 80.8
+      "date": "2026-12-09",
+      "price": 283.59,
+      "rsi": 81.1
     }
   ],
   "oversoldStats": {
-    "count": 8989,
-    "avg_return": 3.96,
-    "median_return": 3.06,
-    "win_rate": 57.9,
+    "count": 9018,
+    "avg_return": 3.98,
+    "median_return": 3.08,
+    "win_rate": 58.0,
     "best_return": 331.09,
     "worst_return": -99.78
   },
   "overboughtStats": {
-    "count": 16971,
+    "count": 16978,
     "avg_return": 3.71,
     "median_return": 2.4,
     "win_rate": 57.9,
@@ -712,5 +694,5 @@
     "overboughtThreshold": 80,
     "lookbackYears": 3
   },
-  "lastUpdated": "2026-12-09T06:15:52.546828Z"
+  "lastUpdated": "2026-12-10T10:03:50.827295Z"
 }
