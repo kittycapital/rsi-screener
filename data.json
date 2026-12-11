@@ -165,28 +165,22 @@
   ],
   "currentOversold": [
     {
-      "ticker": "PARA",
-      "date": "2026-12-09",
-      "price": 2.48,
-      "rsi": 18.1
+      "ticker": "MDT",
+      "date": "2026-12-10",
+      "price": 89.86,
+      "rsi": 19.3
     }
   ],
   "currentOverbought": [
     {
-      "ticker": "AXON",
-      "date": "2026-12-09",
-      "price": 409.9,
-      "rsi": 81.9
-    },
-    {
       "ticker": "IBM",
-      "date": "2026-12-09",
-      "price": 283.59,
-      "rsi": 81.1
+      "date": "2026-12-10",
+      "price": 278.38,
+      "rsi": 80.6
     }
   ],
   "oversoldStats": {
-    "count": 9018,
+    "count": 9049,
     "avg_return": 3.98,
     "median_return": 3.08,
     "win_rate": 58.0,
@@ -194,10 +188,10 @@
     "worst_return": -99.78
   },
   "overboughtStats": {
-    "count": 16978,
-    "avg_return": 3.71,
-    "median_return": 2.4,
-    "win_rate": 57.9,
+    "count": 16904,
+    "avg_return": 3.68,
+    "median_return": 2.38,
+    "win_rate": 57.8,
     "best_return": 165.61,
     "worst_return": -67.61
   },
@@ -694,5 +688,5 @@
     "overboughtThreshold": 80,
     "lookbackYears": 3
   },
-  "lastUpdated": "2026-12-10T10:03:50.827295Z"
+  "lastUpdated": "2026-12-11T11:15:13.597560Z"
 }
