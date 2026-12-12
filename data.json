@@ -165,33 +165,81 @@
   ],
   "currentOversold": [
     {
-      "ticker": "MDT",
-      "date": "2026-12-10",
-      "price": 89.86,
-      "rsi": 19.3
+      "ticker": "HRL",
+      "date": "2026-12-11",
+      "price": 18.62,
+      "rsi": 14.3
     }
   ],
   "currentOverbought": [
     {
-      "ticker": "IBM",
-      "date": "2026-12-10",
-      "price": 278.38,
-      "rsi": 80.6
+      "ticker": "LYV",
+      "date": "2026-12-11",
+      "price": 195.93,
+      "rsi": 87.6
+    },
+    {
+      "ticker": "DIS",
+      "date": "2026-12-11",
+      "price": 131.7,
+      "rsi": 85.3
+    },
+    {
+      "ticker": "RTX",
+      "date": "2026-12-11",
+      "price": 206.04,
+      "rsi": 83.2
+    },
+    {
+      "ticker": "FOX",
+      "date": "2026-12-11",
+      "price": 63.19,
+      "rsi": 82.4
+    },
+    {
+      "ticker": "FOXA",
+      "date": "2026-12-11",
+      "price": 70.47,
+      "rsi": 82.3
+    },
+    {
+      "ticker": "CSCO",
+      "date": "2026-12-11",
+      "price": 117.58,
+      "rsi": 82.1
+    },
+    {
+      "ticker": "TDG",
+      "date": "2026-12-11",
+      "price": 1285.67,
+      "rsi": 80.5
+    },
+    {
+      "ticker": "FFIV",
+      "date": "2026-12-11",
+      "price": 398.95,
+      "rsi": 80.2
+    },
+    {
+      "ticker": "META",
+      "date": "2026-12-11",
+      "price": 687.34,
+      "rsi": 80.2
     }
   ],
   "oversoldStats": {
-    "count": 9049,
-    "avg_return": 3.98,
+    "count": 9081,
+    "avg_return": 3.99,
     "median_return": 3.08,
     "win_rate": 58.0,
     "best_return": 331.09,
     "worst_return": -99.78
   },
   "overboughtStats": {
-    "count": 16904,
-    "avg_return": 3.68,
-    "median_return": 2.38,
-    "win_rate": 57.8,
+    "count": 16812,
+    "avg_return": 3.66,
+    "median_return": 2.36,
+    "win_rate": 57.7,
     "best_return": 165.61,
     "worst_return": -67.61
   },
@@ -688,5 +736,5 @@
     "overboughtThreshold": 80,
     "lookbackYears": 3
   },
-  "lastUpdated": "2026-12-11T11:15:13.597560Z"
+  "lastUpdated": "2026-12-12T11:35:19.057357Z"
 }
