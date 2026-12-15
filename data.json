@@ -165,81 +165,147 @@
   ],
   "currentOversold": [
     {
-      "ticker": "HRL",
-      "date": "2026-12-11",
-      "price": 18.62,
+      "ticker": "ROST",
+      "date": "2026-12-15",
+      "price": 192.87,
+      "rsi": 10.3
+    },
+    {
+      "ticker": "BAC",
+      "date": "2026-12-15",
+      "price": 43.9,
+      "rsi": 10.8
+    },
+    {
+      "ticker": "GILD",
+      "date": "2026-12-15",
+      "price": 156.34,
+      "rsi": 11.8
+    },
+    {
+      "ticker": "NI",
+      "date": "2026-12-15",
+      "price": 42.19,
+      "rsi": 11.9
+    },
+    {
+      "ticker": "TFC",
+      "date": "2026-12-15",
+      "price": 40.61,
+      "rsi": 12.2
+    },
+    {
+      "ticker": "MTB",
+      "date": "2026-12-15",
+      "price": 185.93,
+      "rsi": 12.5
+    },
+    {
+      "ticker": "RF",
+      "date": "2026-12-15",
+      "price": 23.62,
+      "rsi": 12.7
+    },
+    {
+      "ticker": "FITB",
+      "date": "2026-12-15",
+      "price": 45.23,
+      "rsi": 13.5
+    },
+    {
+      "ticker": "CFG",
+      "date": "2026-12-15",
+      "price": 53.04,
+      "rsi": 13.9
+    },
+    {
+      "ticker": "MET",
+      "date": "2026-12-15",
+      "price": 86.32,
+      "rsi": 14.2
+    },
+    {
+      "ticker": "PNC",
+      "date": "2026-12-15",
+      "price": 191.24,
       "rsi": 14.3
+    },
+    {
+      "ticker": "USB",
+      "date": "2026-12-15",
+      "price": 50.79,
+      "rsi": 14.8
+    },
+    {
+      "ticker": "HBAN",
+      "date": "2026-12-15",
+      "price": 12.7,
+      "rsi": 15.1
+    },
+    {
+      "ticker": "ALGN",
+      "date": "2026-12-15",
+      "price": 142.07,
+      "rsi": 15.3
+    },
+    {
+      "ticker": "WFC",
+      "date": "2026-12-15",
+      "price": 72.96,
+      "rsi": 15.3
+    },
+    {
+      "ticker": "GIS",
+      "date": "2026-12-15",
+      "price": 31.3,
+      "rsi": 15.6
+    },
+    {
+      "ticker": "FICO",
+      "date": "2026-12-15",
+      "price": 613.97,
+      "rsi": 15.7
+    },
+    {
+      "ticker": "FE",
+      "date": "2026-12-15",
+      "price": 44.19,
+      "rsi": 15.8
+    },
+    {
+      "ticker": "ACGL",
+      "date": "2026-12-15",
+      "price": 99.6,
+      "rsi": 16.3
+    },
+    {
+      "ticker": "PRU",
+      "date": "2026-12-15",
+      "price": 104.53,
+      "rsi": 16.3
     }
   ],
   "currentOverbought": [
     {
-      "ticker": "LYV",
-      "date": "2026-12-11",
-      "price": 195.93,
-      "rsi": 87.6
-    },
-    {
-      "ticker": "DIS",
-      "date": "2026-12-11",
-      "price": 131.7,
-      "rsi": 85.3
-    },
-    {
-      "ticker": "RTX",
-      "date": "2026-12-11",
-      "price": 206.04,
-      "rsi": 83.2
-    },
-    {
-      "ticker": "FOX",
-      "date": "2026-12-11",
-      "price": 63.19,
-      "rsi": 82.4
-    },
-    {
-      "ticker": "FOXA",
-      "date": "2026-12-11",
-      "price": 70.47,
-      "rsi": 82.3
-    },
-    {
       "ticker": "CSCO",
-      "date": "2026-12-11",
-      "price": 117.58,
-      "rsi": 82.1
-    },
-    {
-      "ticker": "TDG",
-      "date": "2026-12-11",
-      "price": 1285.67,
-      "rsi": 80.5
-    },
-    {
-      "ticker": "FFIV",
-      "date": "2026-12-11",
-      "price": 398.95,
-      "rsi": 80.2
-    },
-    {
-      "ticker": "META",
-      "date": "2026-12-11",
-      "price": 687.34,
-      "rsi": 80.2
+      "date": "2026-12-15",
+      "price": 117.81,
+      "rsi": 83.4
     }
   ],
   "oversoldStats": {
-    "count": 9081,
-    "avg_return": 3.99,
-    "median_return": 3.08,
-    "win_rate": 58.0,
+    "count": 9164,
+    "avg_return": 4.01,
+    "median_return": 3.1,
+    "win_rate": 58.1,
     "best_return": 331.09,
     "worst_return": -99.78
   },
   "overboughtStats": {
-    "count": 16812,
-    "avg_return": 3.66,
-    "median_return": 2.36,
-    "win_rate": 57.7,
+    "count": 16462,
+    "avg_return": 3.63,
+    "median_return": 2.33,
+    "win_rate": 57.5,
     "best_return": 165.61,
     "worst_return": -67.61
   },
@@ -736,5 +802,5 @@
     "overboughtThreshold": 80,
     "lookbackYears": 3
   },
-  "lastUpdated": "2026-12-12T11:35:19.057357Z"
+  "lastUpdated": "2026-12-15T15:51:18.447327Z"
 }
