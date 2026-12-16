@@ -165,144 +165,108 @@
   ],
   "currentOversold": [
     {
-      "ticker": "ROST",
-      "date": "2026-12-15",
-      "price": 192.87,
-      "rsi": 10.3
-    },
-    {
-      "ticker": "BAC",
-      "date": "2026-12-15",
-      "price": 43.9,
-      "rsi": 10.8
-    },
-    {
-      "ticker": "GILD",
-      "date": "2026-12-15",
-      "price": 156.34,
-      "rsi": 11.8
+      "ticker": "FICO",
+      "date": "2026-12-14",
+      "price": 623.3,
+      "rsi": 14.5
     },
     {
       "ticker": "NI",
-      "date": "2026-12-15",
-      "price": 42.19,
-      "rsi": 11.9
-    },
-    {
-      "ticker": "TFC",
-      "date": "2026-12-15",
-      "price": 40.61,
-      "rsi": 12.2
-    },
-    {
-      "ticker": "MTB",
-      "date": "2026-12-15",
-      "price": 185.93,
-      "rsi": 12.5
-    },
-    {
-      "ticker": "RF",
-      "date": "2026-12-15",
-      "price": 23.62,
-      "rsi": 12.7
-    },
-    {
-      "ticker": "FITB",
-      "date": "2026-12-15",
-      "price": 45.23,
-      "rsi": 13.5
-    },
-    {
-      "ticker": "CFG",
-      "date": "2026-12-15",
-      "price": 53.04,
-      "rsi": 13.9
-    },
-    {
-      "ticker": "MET",
-      "date": "2026-12-15",
-      "price": 86.32,
-      "rsi": 14.2
-    },
-    {
-      "ticker": "PNC",
-      "date": "2026-12-15",
-      "price": 191.24,
-      "rsi": 14.3
-    },
-    {
-      "ticker": "USB",
-      "date": "2026-12-15",
-      "price": 50.79,
-      "rsi": 14.8
-    },
-    {
-      "ticker": "HBAN",
-      "date": "2026-12-15",
-      "price": 12.7,
-      "rsi": 15.1
-    },
-    {
-      "ticker": "ALGN",
-      "date": "2026-12-15",
-      "price": 142.07,
-      "rsi": 15.3
-    },
-    {
-      "ticker": "WFC",
-      "date": "2026-12-15",
-      "price": 72.96,
-      "rsi": 15.3
-    },
-    {
-      "ticker": "GIS",
-      "date": "2026-12-15",
-      "price": 31.3,
-      "rsi": 15.6
-    },
-    {
-      "ticker": "FICO",
-      "date": "2026-12-15",
-      "price": 613.97,
-      "rsi": 15.7
+      "date": "2026-12-14",
+      "price": 42.24,
+      "rsi": 15.2
     },
     {
       "ticker": "FE",
-      "date": "2026-12-15",
-      "price": 44.19,
-      "rsi": 15.8
+      "date": "2026-12-14",
+      "price": 44.35,
+      "rsi": 15.7
     },
     {
-      "ticker": "ACGL",
-      "date": "2026-12-15",
-      "price": 99.6,
-      "rsi": 16.3
+      "ticker": "HBAN",
+      "date": "2026-12-14",
+      "price": 12.83,
+      "rsi": 17.5
     },
     {
-      "ticker": "PRU",
-      "date": "2026-12-15",
-      "price": 104.53,
-      "rsi": 16.3
+      "ticker": "CFG",
+      "date": "2026-12-14",
+      "price": 53.77,
+      "rsi": 17.6
+    },
+    {
+      "ticker": "HRL",
+      "date": "2026-12-14",
+      "price": 18.81,
+      "rsi": 17.8
+    },
+    {
+      "ticker": "MET",
+      "date": "2026-12-14",
+      "price": 88.03,
+      "rsi": 18.1
+    },
+    {
+      "ticker": "BAC",
+      "date": "2026-12-14",
+      "price": 44.26,
+      "rsi": 18.2
+    },
+    {
+      "ticker": "FITB",
+      "date": "2026-12-14",
+      "price": 45.67,
+      "rsi": 18.2
+    },
+    {
+      "ticker": "RF",
+      "date": "2026-12-14",
+      "price": 23.93,
+      "rsi": 18.3
+    },
+    {
+      "ticker": "PNC",
+      "date": "2026-12-14",
+      "price": 193.5,
+      "rsi": 18.5
+    },
+    {
+      "ticker": "TFC",
+      "date": "2026-12-14",
+      "price": 41.16,
+      "rsi": 18.6
+    },
+    {
+      "ticker": "NVDA",
+      "date": "2026-12-14",
+      "price": 123.62,
+      "rsi": 18.7
+    },
+    {
+      "ticker": "MTB",
+      "date": "2026-12-14",
+      "price": 188.04,
+      "rsi": 19.8
     }
   ],
   "currentOverbought": [
     {
-      "ticker": "CSCO",
-      "date": "2026-12-15",
-      "price": 117.81,
-      "rsi": 83.4
+      "ticker": "DIS",
+      "date": "2026-12-14",
+      "price": 132.21,
+      "rsi": 83.8
     }
   ],
   "oversoldStats": {
-    "count": 9164,
-    "avg_return": 4.01,
-    "median_return": 3.1,
+    "count": 9118,
+    "avg_return": 3.99,
+    "median_return": 3.08,
     "win_rate": 58.1,
     "best_return": 331.09,
     "worst_return": -99.78
   },
   "overboughtStats": {
-    "count": 16462,
+    "count": 16461,
     "avg_return": 3.63,
     "median_return": 2.33,
     "win_rate": 57.5,
@@ -802,5 +766,5 @@
     "overboughtThreshold": 80,
     "lookbackYears": 3
   },
-  "lastUpdated": "2026-12-15T15:51:18.447327Z"
+  "lastUpdated": "2026-12-16T09:39:48.037667Z"
 }
