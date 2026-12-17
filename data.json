@@ -165,101 +165,137 @@
   ],
   "currentOversold": [
     {
-      "ticker": "FICO",
-      "date": "2026-12-14",
-      "price": 623.3,
-      "rsi": 14.5
+      "ticker": "ROST",
+      "date": "2026-12-15",
+      "price": 192.51,
+      "rsi": 10.2
     },
     {
       "ticker": "NI",
-      "date": "2026-12-14",
-      "price": 42.24,
-      "rsi": 15.2
+      "date": "2026-12-15",
+      "price": 41.83,
+      "rsi": 10.9
     },
     {
-      "ticker": "FE",
-      "date": "2026-12-14",
-      "price": 44.35,
-      "rsi": 15.7
-    },
-    {
-      "ticker": "HBAN",
-      "date": "2026-12-14",
-      "price": 12.83,
-      "rsi": 17.5
-    },
-    {
-      "ticker": "CFG",
-      "date": "2026-12-14",
-      "price": 53.77,
-      "rsi": 17.6
-    },
-    {
-      "ticker": "HRL",
-      "date": "2026-12-14",
-      "price": 18.81,
-      "rsi": 17.8
-    },
-    {
-      "ticker": "MET",
-      "date": "2026-12-14",
-      "price": 88.03,
-      "rsi": 18.1
+      "ticker": "GILD",
+      "date": "2026-12-15",
+      "price": 154.43,
+      "rsi": 11.3
     },
     {
       "ticker": "BAC",
-      "date": "2026-12-14",
-      "price": 44.26,
-      "rsi": 18.2
-    },
-    {
-      "ticker": "FITB",
-      "date": "2026-12-14",
-      "price": 45.67,
-      "rsi": 18.2
-    },
-    {
-      "ticker": "RF",
-      "date": "2026-12-14",
-      "price": 23.93,
-      "rsi": 18.3
-    },
-    {
-      "ticker": "PNC",
-      "date": "2026-12-14",
-      "price": 193.5,
-      "rsi": 18.5
+      "date": "2026-12-15",
+      "price": 44.21,
+      "rsi": 11.4
     },
     {
       "ticker": "TFC",
-      "date": "2026-12-14",
-      "price": 41.16,
-      "rsi": 18.6
-    },
-    {
-      "ticker": "NVDA",
-      "date": "2026-12-14",
-      "price": 123.62,
-      "rsi": 18.7
+      "date": "2026-12-15",
+      "price": 40.27,
+      "rsi": 11.8
     },
     {
       "ticker": "MTB",
-      "date": "2026-12-14",
-      "price": 188.04,
-      "rsi": 19.8
+      "date": "2026-12-15",
+      "price": 184.28,
+      "rsi": 12.0
+    },
+    {
+      "ticker": "RF",
+      "date": "2026-12-15",
+      "price": 23.35,
+      "rsi": 12.1
+    },
+    {
+      "ticker": "FITB",
+      "date": "2026-12-15",
+      "price": 44.72,
+      "rsi": 12.7
+    },
+    {
+      "ticker": "MET",
+      "date": "2026-12-15",
+      "price": 85.28,
+      "rsi": 13.4
+    },
+    {
+      "ticker": "CFG",
+      "date": "2026-12-15",
+      "price": 52.76,
+      "rsi": 13.6
+    },
+    {
+      "ticker": "PNC",
+      "date": "2026-12-15",
+      "price": 190.41,
+      "rsi": 14.0
+    },
+    {
+      "ticker": "GIS",
+      "date": "2026-12-15",
+      "price": 30.68,
+      "rsi": 14.2
+    },
+    {
+      "ticker": "USB",
+      "date": "2026-12-15",
+      "price": 50.49,
+      "rsi": 14.4
+    },
+    {
+      "ticker": "ALGN",
+      "date": "2026-12-15",
+      "price": 140.8,
+      "rsi": 14.7
+    },
+    {
+      "ticker": "HBAN",
+      "date": "2026-12-15",
+      "price": 12.63,
+      "rsi": 14.8
+    },
+    {
+      "ticker": "FE",
+      "date": "2026-12-15",
+      "price": 43.94,
+      "rsi": 15.0
+    },
+    {
+      "ticker": "WMT",
+      "date": "2026-12-15",
+      "price": 120.36,
+      "rsi": 15.0
+    },
+    {
+      "ticker": "FICO",
+      "date": "2026-12-15",
+      "price": 609.96,
+      "rsi": 15.2
+    },
+    {
+      "ticker": "HRL",
+      "date": "2026-12-15",
+      "price": 18.75,
+      "rsi": 15.2
+    },
+    {
+      "ticker": "ACGL",
+      "date": "2026-12-15",
+      "price": 98.82,
+      "rsi": 15.5
     }
   ],
   "currentOverbought": [
     {
-      "ticker": "DIS",
-      "date": "2026-12-14",
-      "price": 132.21,
-      "rsi": 83.8
+      "ticker": "CSCO",
+      "date": "2026-12-15",
+      "price": 118.44,
+      "rsi": 84.9
     }
   ],
   "oversoldStats": {
-    "count": 9118,
-    "avg_return": 3.99,
+    "count": 9163,
+    "avg_return": 4.0,
     "median_return": 3.08,
     "win_rate": 58.1,
     "best_return": 331.09,
@@ -766,5 +802,5 @@
     "overboughtThreshold": 80,
     "lookbackYears": 3
   },
-  "lastUpdated": "2026-12-16T09:39:48.037667Z"
+  "lastUpdated": "2026-12-17T01:58:42.443502Z"
 }
