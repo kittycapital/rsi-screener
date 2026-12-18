@@ -165,147 +165,159 @@
   ],
   "currentOversold": [
     {
-      "ticker": "ROST",
-      "date": "2026-12-15",
-      "price": 192.51,
-      "rsi": 10.2
+      "ticker": "GIS",
+      "date": "2026-12-16",
+      "price": 30.29,
+      "rsi": 4.7
     },
     {
-      "ticker": "NI",
-      "date": "2026-12-15",
-      "price": 41.83,
-      "rsi": 10.9
+      "ticker": "AMP",
+      "date": "2026-12-16",
+      "price": 455.33,
+      "rsi": 7.7
     },
     {
-      "ticker": "GILD",
-      "date": "2026-12-15",
-      "price": 154.43,
-      "rsi": 11.3
-    },
-    {
-      "ticker": "BAC",
-      "date": "2026-12-15",
-      "price": 44.21,
-      "rsi": 11.4
-    },
-    {
-      "ticker": "TFC",
-      "date": "2026-12-15",
-      "price": 40.27,
-      "rsi": 11.8
-    },
-    {
-      "ticker": "MTB",
-      "date": "2026-12-15",
-      "price": 184.28,
-      "rsi": 12.0
-    },
-    {
-      "ticker": "RF",
-      "date": "2026-12-15",
-      "price": 23.35,
-      "rsi": 12.1
+      "ticker": "LYB",
+      "date": "2026-12-16",
+      "price": 44.88,
+      "rsi": 9.7
     },
     {
       "ticker": "FITB",
-      "date": "2026-12-15",
-      "price": 44.72,
-      "rsi": 12.7
+      "date": "2026-12-16",
+      "price": 45.03,
+      "rsi": 9.8
     },
     {
-      "ticker": "MET",
-      "date": "2026-12-15",
-      "price": 85.28,
-      "rsi": 13.4
+      "ticker": "CRM",
+      "date": "2026-12-16",
+      "price": 156.77,
+      "rsi": 10.1
     },
     {
-      "ticker": "CFG",
-      "date": "2026-12-15",
-      "price": 52.76,
-      "rsi": 13.6
+      "ticker": "EG",
+      "date": "2026-12-16",
+      "price": 384.55,
+      "rsi": 10.3
+    },
+    {
+      "ticker": "HIG",
+      "date": "2026-12-16",
+      "price": 122.95,
+      "rsi": 10.3
+    },
+    {
+      "ticker": "RF",
+      "date": "2026-12-16",
+      "price": 23.53,
+      "rsi": 10.5
+    },
+    {
+      "ticker": "NI",
+      "date": "2026-12-16",
+      "price": 41.7,
+      "rsi": 10.6
+    },
+    {
+      "ticker": "NVR",
+      "date": "2026-12-16",
+      "price": 4920.13,
+      "rsi": 10.8
+    },
+    {
+      "ticker": "MTB",
+      "date": "2026-12-16",
+      "price": 185.01,
+      "rsi": 10.9
+    },
+    {
+      "ticker": "AON",
+      "date": "2026-12-16",
+      "price": 313.34,
+      "rsi": 11.6
+    },
+    {
+      "ticker": "UBER",
+      "date": "2026-12-16",
+      "price": 58.3,
+      "rsi": 11.9
+    },
+    {
+      "ticker": "CAG",
+      "date": "2026-12-16",
+      "price": 13.0,
+      "rsi": 12.4
     },
     {
       "ticker": "PNC",
-      "date": "2026-12-15",
-      "price": 190.41,
-      "rsi": 14.0
-    },
-    {
-      "ticker": "GIS",
-      "date": "2026-12-15",
-      "price": 30.68,
-      "rsi": 14.2
+      "date": "2026-12-16",
+      "price": 191.48,
+      "rsi": 12.5
     },
     {
       "ticker": "USB",
-      "date": "2026-12-15",
-      "price": 50.49,
-      "rsi": 14.4
+      "date": "2026-12-16",
+      "price": 50.74,
+      "rsi": 12.5
     },
     {
-      "ticker": "ALGN",
-      "date": "2026-12-15",
-      "price": 140.8,
-      "rsi": 14.7
+      "ticker": "TFC",
+      "date": "2026-12-16",
+      "price": 40.81,
+      "rsi": 13.0
     },
     {
-      "ticker": "HBAN",
-      "date": "2026-12-15",
-      "price": 12.63,
-      "rsi": 14.8
+      "ticker": "AFL",
+      "date": "2026-12-16",
+      "price": 112.38,
+      "rsi": 13.2
     },
     {
-      "ticker": "FE",
-      "date": "2026-12-15",
-      "price": 43.94,
-      "rsi": 15.0
+      "ticker": "COF",
+      "date": "2026-12-16",
+      "price": 163.51,
+      "rsi": 13.2
     },
     {
-      "ticker": "WMT",
-      "date": "2026-12-15",
-      "price": 120.36,
-      "rsi": 15.0
-    },
-    {
-      "ticker": "FICO",
-      "date": "2026-12-15",
-      "price": 609.96,
-      "rsi": 15.2
-    },
-    {
-      "ticker": "HRL",
-      "date": "2026-12-15",
-      "price": 18.75,
-      "rsi": 15.2
-    },
-    {
-      "ticker": "ACGL",
-      "date": "2026-12-15",
-      "price": 98.82,
-      "rsi": 15.5
+      "ticker": "AEE",
+      "date": "2026-12-16",
+      "price": 104.82,
+      "rsi": 13.4
     }
   ],
   "currentOverbought": [
     {
       "ticker": "CSCO",
-      "date": "2026-12-15",
-      "price": 118.44,
+      "date": "2026-12-16",
+      "price": 120.15,
+      "rsi": 85.5
+    },
+    {
+      "ticker": "MKTX",
+      "date": "2026-12-16",
+      "price": 166.93,
       "rsi": 84.9
+    },
+    {
+      "ticker": "FFIV",
+      "date": "2026-12-16",
+      "price": 436.95,
+      "rsi": 82.7
     }
   ],
   "oversoldStats": {
-    "count": 9163,
-    "avg_return": 4.0,
-    "median_return": 3.08,
+    "count": 9200,
+    "avg_return": 4.01,
+    "median_return": 3.1,
     "win_rate": 58.1,
     "best_return": 331.09,
     "worst_return": -99.78
   },
   "overboughtStats": {
-    "count": 16461,
-    "avg_return": 3.63,
-    "median_return": 2.33,
-    "win_rate": 57.5,
+    "count": 16357,
+    "avg_return": 3.6,
+    "median_return": 2.29,
+    "win_rate": 57.4,
     "best_return": 165.61,
     "worst_return": -67.61
   },
@@ -802,5 +814,5 @@
     "overboughtThreshold": 80,
     "lookbackYears": 3
   },
-  "lastUpdated": "2026-12-17T01:58:42.443502Z"
+  "lastUpdated": "2026-12-18T01:05:31.651626Z"
 }
